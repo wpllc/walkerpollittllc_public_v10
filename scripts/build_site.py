@@ -15,6 +15,7 @@ FILES = (
     "travel/stop-letting-your-laptop-eat-your-hotspot/index.html",
     "travel/finding-lodging-in-crowded-project-towns/index.html",
     "travel/project-town-lodging.jpg",
+    "travel/road-receipt-data-hygiene/index.html",
     "robots.txt", "sitemap.xml", "_headers", "_redirects", "_worker.js", "_routes.json",
 )
 
